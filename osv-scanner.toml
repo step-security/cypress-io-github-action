@@ -1,0 +1,43 @@
+[[IgnoredVulns]]
+id = "GHSA-42h4-gpjh-8xhf"
+reason = "Dev dependency of markdown-link-check, not used at runtime; fix needs a breaking major upgrade"
+
+[[IgnoredVulns]]
+id = "GHSA-5pwf-qwq7-cwxj"
+reason = "Dev dependency of markdown-link-check, not used at runtime; fix needs a breaking major upgrade"
+
+[[IgnoredVulns]]
+id = "GHSA-67qx-9g9r-35qr"
+reason = "Dev dependency of markdown-link-check, not used at runtime; fix needs a breaking major upgrade"
+
+[[IgnoredVulns]]
+id = "GHSA-f3vc-4w2g-4762"
+reason = "Dev dependency of markdown-link-check, not used at runtime; fix needs a breaking major upgrade"
+
+[[IgnoredVulns]]
+id = "GHSA-pvqx-4ghw-x6gp"
+reason = "Dev dependency of markdown-link-check, not used at runtime; fix needs a breaking major upgrade"
+
+[[IgnoredVulns]]
+id = "GHSA-qx47-vpjg-465w"
+reason = "Dev dependency of markdown-link-check, not used at runtime; fix needs a breaking major upgrade"
+
+[[IgnoredVulns]]
+id = "GHSA-2xp8-p559-r942"
+reason = "Dev dependency of markdown-link-check, not used at runtime; fix needs a breaking major upgrade"
+
+[[IgnoredVulns]]
+id = "GHSA-4x64-245j-54h4"
+reason = "Dev dependency of markdown-link-check, not used at runtime; fix needs a breaking major upgrade"
+
+[[IgnoredVulns]]
+id = "GHSA-9j36-46c5-8qff"
+reason = "Dev dependency of markdown-link-check, not used at runtime; fix needs a breaking major upgrade"
+
+[[IgnoredVulns]]
+id = "GHSA-wp8c-jm64-5g84"
+reason = "Dev dependency of markdown-link-check, not used at runtime; fix needs a breaking major upgrade"
+
+[[IgnoredVulns]]
+id = "GHSA-2gwh-2hvc-7qgh"
+reason = "globEscape only receives runner-controlled paths; no patched version available"
