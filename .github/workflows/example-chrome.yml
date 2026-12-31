@@ -44,7 +44,7 @@ jobs:
           # As of Cypress v8.0 the `cypress run` command
           # executes tests in `headless` mode by default
 
-      - uses: actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f # v7.0.0
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: screenshots-headless-chrome
           path: examples/browser/cypress/screenshots
@@ -59,7 +59,7 @@ jobs:
           headed: true
           summary-title: 'Chrome headed'
 
-      - uses: actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f # v7.0.0
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: screenshots-headed-chrome
           path: examples/browser/cypress/screenshots
